@@ -6,7 +6,6 @@
 
 ## Démarrage
 ```bash
-cp .env.example .env
 docker compose up -d
 ```
 
@@ -22,7 +21,7 @@ docker compose up -d
 
 SQL*Plus:
 ```bash
-sqlplus STAGIAIRE/StagiairePwChangeMe!@//localhost:1521/COURSPDB
+sqlplus STAGIAIRE/c0ursDbS1@//localhost:1521/COURSPDB
 ```
 
 JDBC:
