@@ -1,0 +1,61 @@
+;;; 
+Import: Release 23.26.1.0.0 - Production on Mon Mar 16 18:05:43 2026
+Version 23.26.1.0.0
+
+Copyright (c) 1982, 2026, Oracle and/or its affiliates.  All rights reserved.
+;;; 
+Connected to: Oracle AI Database 26ai Free Release 23.26.1.0.0 - Develop, Learn, and Run for Free
+16-MAR-26 18:05:46.779: ;;; **************************************************************************
+16-MAR-26 18:05:46.781: ;;; Parfile values:
+16-MAR-26 18:05:46.783: ;;;  parfile:  exclude=USER,SYSTEM_GRANT,DEFAULT_ROLE,ROLE_GRANT
+16-MAR-26 18:05:46.785: ;;;  parfile:  schemas=STAGIAIRE,STAGIAIRE
+16-MAR-26 18:05:46.787: ;;;  parfile:  transform=segment_attributes:n
+16-MAR-26 18:05:46.789: ;;;  parfile:  table_exists_action=replace
+16-MAR-26 18:05:46.791: ;;;  parfile:  metrics=Y
+16-MAR-26 18:05:46.793: ;;;  parfile:  logtime=all
+16-MAR-26 18:05:46.795: ;;;  parfile:  logfile=impdp.log
+16-MAR-26 18:05:46.797: ;;;  parfile:  dumpfile=expStagiaire.dmp
+16-MAR-26 18:05:46.799: ;;;  parfile:  directory=DP_DIR
+16-MAR-26 18:05:46.801: ;;;  parfile:  userid=STAGIAIRE/********@//localhost:1521/COURSPDB
+16-MAR-26 18:05:46.803: ;;; **************************************************************************
+16-MAR-26 18:05:47.257: W-1 Startup on instance 1 took 1 seconds
+16-MAR-26 18:05:48.001: W-1 Master table "STAGIAIRE"."SYS_IMPORT_SCHEMA_01" successfully loaded/unloaded
+16-MAR-26 18:05:48.395: Starting "STAGIAIRE"."SYS_IMPORT_SCHEMA_01":  STAGIAIRE/********@//localhost:1521/COURSPDB parfile=/tmp/impdp.par 
+16-MAR-26 18:05:48.689: W-1 Processing object type SCHEMA_EXPORT/TABLE/TABLE
+16-MAR-26 18:05:49.848: W-1      Completed 20 TABLE objects in 1 seconds
+16-MAR-26 18:05:49.910: W-1 Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
+16-MAR-26 18:05:50.487: W-1 . . imported "STAGIAIRE"."INDICATEURS"                    28.1 MB  476091 rows in 1 seconds using direct_path
+16-MAR-26 18:05:50.603: W-1 . . imported "STAGIAIRE"."DETAILS_COMMANDES"              12.6 MB  476091 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.634: W-1 . . imported "STAGIAIRE"."COMMANDES"                     615.6 KB   13462 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.659: W-1 . . imported "STAGIAIRE"."DIM_TEMPS"                     509.9 KB   14610 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.679: W-1 . . imported "STAGIAIRE"."EMPLOYES"                       21.3 KB     111 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.697: W-1 . . imported "STAGIAIRE"."CLIENTS"                        20.1 KB      91 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.718: W-1 . . imported "STAGIAIRE"."DIM_PRODUITS"                   17.1 KB     120 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.739: W-1 . . imported "STAGIAIRE"."PRODUITS"                       17.1 KB     120 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.758: W-1 . . imported "STAGIAIRE"."FOURNISSEURS"                   11.9 KB      30 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.778: W-1 . . imported "STAGIAIRE"."DIM_EMPLOYES"                   11.8 KB      92 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.797: W-1 . . imported "STAGIAIRE"."DIM_GEOGRAPHIE"                 10.5 KB      92 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.817: W-1 . . imported "STAGIAIRE"."DIM_CLIENTS"                     9.8 KB      91 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.836: W-1 . . imported "STAGIAIRE"."CATEGORIES"                      6.5 KB      10 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.839: W-1 . . imported "STAGIAIRE"."QUANTITES_CLIENTS"                 0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.840: W-1 . . imported "STAGIAIRE"."VENTES_ANNEES"                     0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.841: W-1 . . imported "STAGIAIRE"."VENTES_CLIENTS"                    0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.842: W-1 . . imported "STAGIAIRE"."VENTES_CLIENTS_2009"               0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.844: W-1 . . imported "STAGIAIRE"."VENTES_CLIENTS_2010"               0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.845: W-1 . . imported "STAGIAIRE"."VENTES_CLIENTS_2011"               0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:50.846: W-1 . . imported "STAGIAIRE"."VENTES_MOIS"                       0 KB       0 rows in 0 seconds using direct_path
+16-MAR-26 18:05:51.006: W-1 Processing object type SCHEMA_EXPORT/TABLE/INDEX/INDEX
+16-MAR-26 18:05:51.761: W-1      Completed 7 INDEX objects in 0 seconds
+16-MAR-26 18:05:51.761: W-1 Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+16-MAR-26 18:05:52.729: W-1      Completed 14 CONSTRAINT objects in 1 seconds
+16-MAR-26 18:05:52.729: W-1 Processing object type SCHEMA_EXPORT/TABLE/INDEX/STATISTICS/INDEX_STATISTICS
+16-MAR-26 18:05:52.741: W-1      Completed 21 INDEX_STATISTICS objects in 0 seconds
+16-MAR-26 18:05:52.741: W-1 Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+16-MAR-26 18:05:53.112: W-1      Completed 14 REF_CONSTRAINT objects in 1 seconds
+16-MAR-26 18:05:53.112: W-1 Processing object type SCHEMA_EXPORT/TABLE/STATISTICS/TABLE_STATISTICS
+16-MAR-26 18:05:53.124: W-1      Completed 20 TABLE_STATISTICS objects in 0 seconds
+16-MAR-26 18:06:02.566: W-1      Completed 1 [internal] STATISTICS objects in 9 seconds
+16-MAR-26 18:06:02.613: W-1      Completed 20 SCHEMA_EXPORT/TABLE/TABLE_DATA objects in 1 seconds
+16-MAR-26 18:06:02.643: Job "STAGIAIRE"."SYS_IMPORT_SCHEMA_01" successfully completed at Mon Mar 16 18:06:02 2026 elapsed 0 00:00:17
+16-MAR-26 18:06:02.651: Job "STAGIAIRE"."SYS_IMPORT_SCHEMA_01" successfully completed at Mon Mar 16 18:06:02 2026 elapsed 0 00:00:17
+

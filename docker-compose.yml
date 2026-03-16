@@ -1,0 +1,28 @@
+services:
+  oracle:
+    image: gvenzl/oracle-free:23-slim
+    container_name: cours-oracle
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD}
+      # crée une PDB si elle n'existe pas (sinon, vous pouvez utiliser FREEPDB1)
+      ORACLE_DATABASE: ${ORACLE_PDB}
+      # infos applicatives pour les scripts init
+      APP_USER: ${APP_USER}
+      APP_USER_PASSWORD: ${APP_PASSWORD}
+    ports:
+      - "${ORACLE_PORT}:1521"
+    volumes:
+      - oracle_data:/opt/oracle/oradata
+      - ./init:/container-entrypoint-initdb.d:ro
+      # dump Data Pump + logs (côté serveur)
+      - ./dpdump:/opt/oracle/dpdump
+    shm_size: "1g"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 10s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+volumes:
+  oracle_data:
